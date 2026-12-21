@@ -23,7 +23,6 @@
 *.dll
 *.so.*
 
-
 # Fortran module files
 *.mod
 *.smod
@@ -43,6 +42,7 @@
 build/
 Build/
 build-*/
+build_*/
 
 # CMake generated files
 CMakeFiles/
@@ -68,3 +68,9 @@ vcpkg_installed/
 Testing/
 .cache/
 .DS_Store
+
+# third-party
+lib/
+
+# benchmark results
+results.md
