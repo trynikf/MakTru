@@ -1,3 +1,4 @@
-add_library(sortlib SHARED sort.cpp)
-target_include_directories(sortlib PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
-set(SORT_LIB sortlib PARENT_SCOPE)
+set(LIB_NAME_SORT sortlib)
+add_library(${LIB_NAME_SORT} SHARED sort.cpp)
+target_include_directories(${LIB_NAME_SORT} PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
+set(SORT_LIB ${LIB_NAME_SORT} PARENT_SCOPE)

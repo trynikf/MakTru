@@ -1,0 +1,4 @@
+set(LIB_NAME_FACTORIAL factorlib)
+add_library(${LIB_NAME_FACTORIAL} SHARED factorial.cpp)
+target_include_directories(${LIB_NAME_FACTORIAL} PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
+set(FACTORIAL_LIB ${LIB_NAME_FACTORIAL} PARENT_SCOPE)
