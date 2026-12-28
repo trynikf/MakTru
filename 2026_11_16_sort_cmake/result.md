@@ -1,19 +1,19 @@
-| Сортировка | 10 000 (мс) | 100 000 (мс) |
-|---|---:|---:|
-| bubble_sort_classic | 98.37 | 8500.68 |
-| bubble_sort_no_swapped | 81.73 | 8756.99 |
-| bubble_sort_last_swap | 84.60 | 9069.92 |
-| shaker_sort_classic | 64.30 | 6541.36 |
-| shaker_sort_optimized | 63.76 | 6678.41 |
-| odd_even_sort | 81.95 | 8088.68 |
-| comb_sort | 0.90 | 14.15 |
-| selection_sort | 48.20 | 4553.31 |
-| insert_sort_classic | 37.27 | 3470.57 |
-| insert_sort_binary | 21.42 | 2073.74 |
-| shell_sort | 1.23 | 18.22 |
-| quick_sort | 0.69 | 8.45 |
-| merge_sort | 1.62 | 11.52 |
-| heap_sort | 1.23 | 16.60 |
-| intro_sort | 0.59 | 8.67 |
-| lsd_sort | 2.68 | 26.88 |
-| msd_sort | 3.22 | 31.66 |
+Function | count elem | time | count elem | time |
+factorial                10k:     0.12 ms   100k:     1.89 ms
+bubble_sort_classic      10k:    86.93 ms   100k:  8909.84 ms
+bubble_sort_no_swapped   10k:    85.15 ms   100k:  9244.56 ms
+bubble_sort_last_swap    10k:    87.86 ms   100k:  9105.29 ms
+shaker_sort_classic      10k:    66.57 ms   100k:  6636.55 ms
+shaker_sort_optimized    10k:    63.70 ms   100k:  7247.62 ms
+odd_even_sort            10k:    79.59 ms   100k:  8070.10 ms
+comb_sort                10k:     1.06 ms   100k:    12.15 ms
+selection_sort           10k:    46.05 ms   100k:  5005.07 ms
+insert_sort_classic      10k:    36.72 ms   100k:  3661.32 ms
+insert_sort_binary       10k:    21.23 ms   100k:  2093.38 ms
+shell_sort               10k:     1.24 ms   100k:    17.51 ms
+quick_sort               10k:     0.76 ms   100k:     8.37 ms
+merge_sort               10k:     0.92 ms   100k:    10.95 ms
+heap_sort                10k:     1.34 ms   100k:    17.40 ms
+intro_sort               10k:     0.70 ms   100k:     7.33 ms
+lsd_sort                 10k:     2.62 ms   100k:    26.17 ms
+msd_sort                 10k:     3.08 ms   100k:    31.00 ms
